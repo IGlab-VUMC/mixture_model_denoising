@@ -1,5 +1,12 @@
-### Negative Binomial Mixture Model for Identifica-tion of Noise in Antibody-Antigen Specificity Predictions from Single-Cell Data
-Wasdin et al., Bioinformatics Advances, 2024.
+### Negative Binomial Mixture Model for Identification of Noise in Antibody-Antigen Specificity Predictions from Single-Cell Data
+
+<p align="center">
+<img width="700" height="250" alt="Picture9" src="https://github.com/user-attachments/assets/a79452c9-b5fd-4e2d-b5a8-a4db3f9b3c7f" />
+</p>
+
+#### Wasdin et al., Bioinformatics Advances, 2024.
+https://academic.oup.com/bioinformaticsadvances/article/4/1/vbae170/7916500?guestAccessKey=
+
 
 -------------- 
 
